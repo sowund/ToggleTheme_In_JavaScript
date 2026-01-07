@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="bit">Bannari Amman Institute of Technology</p>
+    <img id="image" src="" alt="">
+    <button  onclick="changeImage()">Click me</button>
+    <button  onclick="resetImage()">Reset</button>
+    <form action="" onsubmit="validsubmit()">
+        <label for="fname">Name</label>
+        <input type="text" id="fname" name="fname">
+        <input type="submit" value="Submit">
+        
+    </form>
+
+    <script>
+        // const element = document.getElementById("bit");
+        // element.innerHTML = "Kongu Engineering College";
+
+        //Document element by image id
+        // document.getElementById("image").src =
+        //     "data:image/jpeg;base64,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";
+        document.getElementById("bit").style.color = "blue";
+        function changeImage() {
+            document.getElementById("image").src = "bulboff.png"
+        }
+
+        function resetImage() {
+            document.getElementById("image").src = "bulbon1.png";
+        }
+
+        function validsubmit()
+        {
+            const name = document.getElementById("fname").value;
+            if(name=="")
+            {
+                alert("Name field cannot be empty");
+                return false;//this is to convey that still the form is not submitted            }
+        }
+    }
+    </script>
+</body>
+
+</html>
